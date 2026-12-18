@@ -1,0 +1,94 @@
+CASTRO SYNDICATE • YAYIN PAKETİ / V8
+========================================
+ 
+TEK SAYFA: Castro-Syndicate.html
+Görseller, CSS ve JS HTML dosyasının içinde. Müzik için yanında music/
+klasörü ve isteğe bağlı music-config.js olmalıdır. Raphael hikâyesi internet ister.
+
+DÜZENLENEBİLİR SÜRÜM: index.html
+Bu ZIP'i tüm dosyalarıyla çıkart. index.html sayfasını aç.
+style.v8.css tasarım, app.v8.js hareketler/ses/galeri, vault.v8.js arşiv girişleri, assets/ görseller, music/ MP3 dosyaları.
+Kapsamlı divizyon içerikleri index.html içindeki data-division-id alanları altında.
+İstersen her divizyonu kendi sayfası olarak divisions/ klasöründen düzenle:
+- management.html
+- preatorium.html
+- street-cell.html
+- der-operation.html
+
+9 İLETİ HİBRİT PAKETİ
+forum/ klasörü dokuz ayrı HTML parçası içerir. Ayrıca divisions/ klasörü
+dört bağımsız, tam içerikli divizyon sayfasıdır. Bunlar dokuz iletiden
+farklı olarak isteğe bağlı ayrı sayfalardır; bölüm 05'te hepsine bağlantı var.
+
+1) 01-kimlik.html
+2) 02-tarihce.html
+3) 03-rehber.html
+4) 04-management.html
+5) 05-divizyonlar.html
+6) 06-holding.html
+7) 07-karakterler.html
+8) 08-raphael-svastan.html
+9) 09-arsiv.html
+
+Forumda kullanılabilmesi için index.html, style.v8.css, app.v8.js, vault.v8.js, assets/,
+music-config.js, music/, forum/ ve divisions/ klasörlerini birlikte statik bir HTTPS sunucuya yükleyin.
+Rina'daki eski Raphael hikâyesinin iframe yöntemi kaynakta gözlendi.
+Forumun güncel iframe söz dizimi ve boyut izinleri henüz doğrulanmadı.
+Her parçanın URL'sini forum düzenleyicisinin sağladığı gömme aracıyla
+önizleyin; gerekirse bütün arşivin index.html bağlantısını paylaşın.
+Henüz herhangi bir forum iletisi değiştirilmiş veya site yayınlanmış değil.
+
+GÖRSEL KAYNAKLARI
+- Altı logo: Kullanıcının son mesajdaki orijinal WebP görselleri; yeniden
+  çizilmedi. Arayüzde uygun ölçülerde ve orijinal renklerle gösterilir.
+- Forum görselleri: https://www.rina-roleplay.com/gtav/index.php?topic=60161.0
+  history.jpg: https://i.hizliresim.com/jqxsw11.png
+  structure.jpg: https://i.hizliresim.com/aaiseuq.png
+  city2.jpg: https://i.hizliresim.com/2b4u1xb.png
+  Ek kareler https://www.rina-roleplay.com/gtav/index.php?topic=60161.10
+  frame-25xicds.jpg: https://i.hizliresim.com/25xicds.png
+  frame-fmngqcr.jpg: https://i.hizliresim.com/fmngqcr.png
+  frame-3fibw3z.jpg: https://i.hizliresim.com/3fibw3z.png
+  Ek karelerde oyun arayüzü kırpılmıştır.
+- Raphael arşiv fotoğrafları: https://dntime.github.io/Raphaelsvastan1/
+- hero.jpg: Önceki tasarım için AI ile üretilen temsili şehir atmosferi,
+  gerçek oyun içi ekran görüntüsü değildir. Diğer belirtilen ekran
+  görüntüleri kullanıcının forum arşivinden alınmıştır.
+- Holding bilgileri: https://www.rina-roleplay.com/gtav/index.php?topic=66172.0
+  Satılan gayrimenkul markası yeni sürümden çıkarılmıştır.
+
+SES — YAYINDAN ÖNCE VEYA SONRA MÜZİKLERİ DEĞİŞTİRME
+1. ZIP dosyasını çıkartın. music/ klasörünü açın.
+2. Web sitesinde yayımlama izniniz bulunan MP3 dosyalarını aynı adlarla
+   aşağıdaki dosyaların üzerine yerleştirin:
+   management.mp3     Management
+   preatorium.mp3     Preatorium
+   street-cell.mp3    Street Cell
+   der-operation.mp3  Der Operation
+   holding.mp3        Castro Global Holdings
+3. İsterseniz music-config.js içinde ziyaretçiye gösterilen başlıkları değiştirin.
+4. Tüm klasörü sunucuya yükleyin (index.html giriş sayfasıdır).
+   Tek HTML tercih ederseniz Castro-Syndicate.html, music/ ve
+   music-config.js dosyalarını aynı dizine yüklemeniz yeterlidir.
+5. Yayından sonra aynı adlı MP3 dosyalarını sunucuda değiştirmeniz yeterli;
+   HTML'i tekrar oluşturmanıza gerek yoktur. Önbellek nedeniyle yenileme gerekebilir.
+Ziyaretçiler MP3 seçmez, site içindeki oynat düğmesiyle sunucudaki sesi dinler.
+Pakette varsayılan kısa, özgün atmosfer MP3'leri vardır. Telifli şarkılar kopyalanmadı.
+Otomatik müzik çalmaz.
+
+GİZLİ ARŞİV
+Tarihçe bölümünde bir ipucu ve son arşiv bölümünde mühür bulunur.
+Şifre, ilk tanıtım tarihinin GGAAyy biçimidir (260226). İki sayfalık dosya
+AES-GCM ile şifrelenmiştir; HTTPS veya Web Crypto destekleyen yerel tarayıcıda
+açılır. Bu kısa şifre bir bulmacadır, gerçek hassas bilgileri korumak için uygun
+değildir. Gerçek soruşturma kaydı değildir. Sebastian Holmes, Sergeant I unvanıyla kurgusal imza sahibidir.
+
+İKİNCİ GİZLİ ARŞİV / REHBER
+Hiyerarşi bölümünün merkezindeki Castro amblemini veya Arşiv mührü
+bağlantısını tıklayın. Alternatif: index.html#handbook-file. Şifre: CASTR.
+Arşiv betiği ana site betiğinden bağımsızdır. JavaScript ve güncel tarayıcı
+gerekir; barındırma için HTTPS kullanın. Yeni v8 dosyalarını birlikte yükleyin.
+Terimler, dokuz kural, on rol ve ekran görüntüsü paylaşım tablosu ayrı sekmelerde.
+Rehber kurgu ve topluluk sınırlarıyla düzenlendi. Özel davet bağlantıları
+kısa şifreyle korunan herkese açık sitede yer almaz.
+Her iki şifre de bulmaca amaçlıdır; gerçek yetkilendirme sistemi değildir.
